@@ -6,7 +6,9 @@ Comments are expected in long methods that are not immediately obvious in their 
 ## Formatting
 Try to limit your lines to less than 100 columns wide. If you exceed amount significantly, place a line break at an appropriate location.
 
-Each line should contain only one statement.
+Each line should contain only one statement. Exceptions to the rule include short if-statements that result in a return.
+
+Curly brackets should always be on their own line.
 
 All code (with the exception of auto-implemented properties) should use [Allman style indentation] (https://en.wikipedia.org/wiki/Indent_style#Allman_style).
 
@@ -17,7 +19,7 @@ If a namespace is used more than once, please include it with the `using ` keywo
 
 Fields should be named in camelCase, while other code should be in Pascal case. We follow the same rules as described [by Microsoft] (https://msdn.microsoft.com/en-us/library/x2dbyw72(v=vs.71).aspx) for name capitalization.
 
-Interfaces always begin with an I. If you have two interfaces with the same name, but one is generic, end the generic's file name with `_generic.cs`.
+Interfaces always begin with an I. If you have two interfaces with the same name, but one is generic, end the generic's file name with `_generic.cs`, or include the two interfaces in the same code file (as long as the file does not exceed 200 lines).
 
 ## Other Rules
-Please use a `for` loop instead of a `foreach` loop whenever possible.
+Please use a `for` loop instead of a `foreach` loop whenever possible. This is for speed purposes.

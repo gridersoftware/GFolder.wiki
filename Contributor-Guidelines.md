@@ -8,7 +8,7 @@ Try to limit your lines to less than 100 columns wide. If you exceed amount sign
 
 Each line should contain only one statement. Exceptions to the rule include short if-statements that result in a return.
 
-Curly brackets should always be on their own line.
+Curly brackets should ***ALWAYS** be on their own line. Code that violates this rule WILL NOT be accepted.
 
 All code (with the exception of auto-implemented properties) should use [Allman style indentation] (https://en.wikipedia.org/wiki/Indent_style#Allman_style).
 
